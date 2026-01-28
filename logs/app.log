@@ -1,0 +1,133 @@
+[18:01:41.124687] Программа запущена в 18:01:41.123686100
+[18:01:41.127686] Исходный массив: [64, 34, 25, 12, 22, 11, 90, 5, 78, 33]
+[18:01:41.140685100]  max=90, min=5, sum=374
+2026-01-26 18:42:43 INFO  com.task.Main - Программа запущена в 18:42:43.631477800
+2026-01-26 18:42:43 INFO  com.task.Main - Исходный массив: [64, 34, 25, 12, 22, 11, 90, 5, 78, 33]
+2026-01-26 18:42:43 INFO  com.task.Main - Статистика массива - max: 90, min: 5, sum: 374
+2026-01-26 18:42:43 INFO  com.task.Main - Quicksort завершён
+2026-01-26 18:42:43 INFO  com.task.Main - Buble sort завершён
+2026-01-28 15:21:56 INFO  com.task.Main - Программа запущена в 15:21:56.242443300
+2026-01-28 15:21:56 INFO  com.task.Main - Исходный массив: [64, 34, 25, 12, 22, 11, 90, 5, 78, 33]
+2026-01-28 15:21:56 INFO  com.task.Main - Статистика массива - max: 90, min: 5, sum: 374
+2026-01-28 15:21:56 INFO  com.task.Main - Quicksort завершён
+2026-01-28 15:21:56 INFO  com.task.Main - Buble sort завершён
+2026-01-28 16:25:41 INFO  com.task.Main - Программа запущена в 16:25:41.619559100
+2026-01-28 16:25:41 INFO  com.task.Main - Чтение данных из файла: data\array_data.txt
+2026-01-28 16:25:41 ERROR com.task.Main - Критическая ошибка: data\array_data.txt
+java.nio.file.NoSuchFileException: data\array_data.txt
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85) ~[?:?]
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103) ~[?:?]
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108) ~[?:?]
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:231) ~[?:?]
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:357) ~[?:?]
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:399) ~[?:?]
+	at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:371) ~[?:?]
+	at java.base/java.nio.file.Files.newInputStream(Files.java:154) ~[?:?]
+	at java.base/java.nio.file.Files.newBufferedReader(Files.java:2645) ~[?:?]
+	at java.base/java.nio.file.Files.readAllLines(Files.java:3085) ~[?:?]
+	at com.task.Main.main(Main.java:39) [Task1/:?]
+2026-01-28 16:26:13 INFO  com.task.Main - Программа запущена в 16:26:13.837472900
+2026-01-28 16:26:13 INFO  com.task.Main - Чтение данных из файла: data\Numbers.txt
+2026-01-28 16:26:13 INFO  com.task.Main - Прочитано строк: 4
+2026-01-28 16:26:13 INFO  com.task.Main - алидность
+2026-01-28 16:26:13 INFO  com.task.Main - Строка 1 валидная: '1 2 3' → [1, 2, 3]
+2026-01-28 16:26:13 WARN  com.task.Main - Строка 2 невалидная: '1 2 x3 6..5 77'
+2026-01-28 16:26:13 INFO  com.task.Main - Строка 4 валидная: '11 2' → [11, 2]
+2026-01-28 16:26:13 INFO  com.task.Main - Создано валидных CustomArray объектов: 2
+2026-01-28 16:26:13 INFO  com.task.Main - Обработка CustomArray #1:
+2026-01-28 16:26:13 INFO  com.task.Main - Обработка CustomArray #2:
+2026-01-28 16:26:13 INFO  com.task.Main - Программа завершена успешно в 16:26:13.856471300
+2026-01-28 16:30:55 INFO  com.task.Main - Программа запущена в 16:30:55.676792300
+2026-01-28 16:30:55 INFO  com.task.Main - Чтение данных из файла: data\array_data.txt
+2026-01-28 16:30:55 ERROR com.task.Main - Критическая ошибка: data\array_data.txt
+java.nio.file.NoSuchFileException: data\array_data.txt
+	at java.base/sun.nio.fs.WindowsException.translateToIOException(WindowsException.java:85) ~[?:?]
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:103) ~[?:?]
+	at java.base/sun.nio.fs.WindowsException.rethrowAsIOException(WindowsException.java:108) ~[?:?]
+	at java.base/sun.nio.fs.WindowsFileSystemProvider.newByteChannel(WindowsFileSystemProvider.java:231) ~[?:?]
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:357) ~[?:?]
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:399) ~[?:?]
+	at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:371) ~[?:?]
+	at java.base/java.nio.file.Files.newInputStream(Files.java:154) ~[?:?]
+	at java.base/java.nio.file.Files.newBufferedReader(Files.java:2645) ~[?:?]
+	at java.base/java.nio.file.Files.readAllLines(Files.java:3085) ~[?:?]
+	at com.task.Main.main(Main.java:39) [Task1/:?]
+2026-01-28 16:31:08 INFO  com.task.Main - Программа запущена в 16:31:08.815462500
+2026-01-28 16:31:08 INFO  com.task.Main - Чтение данных из файла: data\Numbers.txt
+2026-01-28 16:31:08 INFO  com.task.Main - Прочитано строк: 4
+2026-01-28 16:31:08 INFO  com.task.Main - Читаем строку 1: '1 2 3'
+2026-01-28 16:31:08 INFO  com.task.Main - Строка 1 валидна: '1 2 3' → [1, 2, 3]
+2026-01-28 16:31:08 INFO  com.task.Main - Читаем строку 2: '1 2 x3 6..5 77'
+2026-01-28 16:31:08 WARN  com.task.Main - Строка 2 невалидна: '1 2 x3 6..5 77'
+2026-01-28 16:31:08 INFO  com.task.Main - Читаем строку 3: ''
+2026-01-28 16:31:08 WARN  com.task.Main - Строка 3 невалидна: ''
+2026-01-28 16:31:08 INFO  com.task.Main - Читаем строку 4: '11 2'
+2026-01-28 16:31:08 INFO  com.task.Main - Строка 4 валидна: '11 2' → [11, 2]
+2026-01-28 16:31:08 INFO  com.task.Main - Создано валидных CustomArray объектов: 2
+2026-01-28 16:31:08 INFO  com.task.Main - Обработка CustomArray #1:
+2026-01-28 16:31:08 INFO  com.task.Main - Обработка CustomArray #2:
+2026-01-28 16:31:08 INFO  com.task.Main - Программа завершена успешно в 16:31:08.836461200
+2026-01-28 16:35:26 INFO  com.task.Main - Программа запущена в 16:35:26.087693800
+2026-01-28 16:35:26 INFO  com.task.Main - Чтение данных из файла: data\Numbers.txt
+2026-01-28 16:35:26 INFO  com.task.Main - Прочитано строк: 4
+2026-01-28 16:35:26 INFO  com.task.Main - Строка [1]: '1 2 3'
+2026-01-28 16:35:26 INFO  com.task.Main - Строка [2]: '1 2 x3 6..5 77'
+2026-01-28 16:35:26 INFO  com.task.Main - Строка [3]: ''
+2026-01-28 16:35:26 INFO  com.task.Main - Строка [4]: '11 2'
+2026-01-28 16:35:26 INFO  com.task.Main - Обрабатываем строку 1: '1 2 3'
+2026-01-28 16:35:26 INFO  com.task.Main -  Строка 1 ВАЛИДНА → добавлено 3 чисел
+2026-01-28 16:35:26 INFO  com.task.Main - Обрабатываем строку 2: '1 2 x3 6..5 77'
+2026-01-28 16:35:26 WARN  com.task.Main -  Строка 2 НЕВАЛИДНА
+2026-01-28 16:35:26 INFO  com.task.Main - Обрабатываем строку 3: ''
+2026-01-28 16:35:26 WARN  com.task.Main -  Строка 3 НЕВАЛИДНА
+2026-01-28 16:35:26 INFO  com.task.Main - Обрабатываем строку 4: '11 2'
+2026-01-28 16:35:26 INFO  com.task.Main -  Строка 4 ВАЛИДНА → добавлено 2 чисел
+2026-01-28 16:35:26 INFO  com.task.Main - ОДИН МАССИВ из всех валидных строк: [1, 2, 3, 11, 2]
+2026-01-28 16:35:26 INFO  com.task.Main - Обработка единого CustomArray:
+2026-01-28 16:35:26 INFO  com.task.Main - Программа завершена успешно в 16:35:26.109693
+2026-01-28 16:37:28 INFO  com.task.Main - Программа запущена в 16:37:28.239654700
+2026-01-28 16:37:28 INFO  com.task.Main - Чтение данных из файла: data\Numbers.txt
+2026-01-28 16:37:28 INFO  com.task.Main - Прочитано строк: 4
+2026-01-28 16:37:28 INFO  com.task.Main - === ВСЕ СТРОКИ ИЗ ФАЙЛА ===
+2026-01-28 16:37:28 INFO  com.task.Main - Строка [1]: '1 2 3'
+2026-01-28 16:37:28 INFO  com.task.Main - Строка [2]: '1 2 x3 6..5 77'
+2026-01-28 16:37:28 INFO  com.task.Main - Строка [3]: ''
+2026-01-28 16:37:28 INFO  com.task.Main - Строка [4]: '11 2'
+2026-01-28 16:37:28 INFO  com.task.Main - ========================
+2026-01-28 16:37:28 INFO  com.task.Main - === СОБИРАЕМ ОДИН МАССИВ ИЗ ВСЕХ СТРОК ===
+2026-01-28 16:37:28 INFO  com.task.Main - Обрабатываем строку 1: '1 2 3'
+2026-01-28 16:37:28 INFO  com.task.Main - ✅ Строка 1 ВАЛИДНА полностью → добавлено 3 чисел
+2026-01-28 16:37:28 INFO  com.task.Main - Обрабатываем строку 2: '1 2 x3 6..5 77'
+2026-01-28 16:37:28 INFO  com.task.Main - ⚠️  Строка 2 НЕВАЛИДНА полностью, но извлекаем числа
+2026-01-28 16:37:28 INFO  com.task.Main -    ✅ Извлечено число из строки 2: 1
+2026-01-28 16:37:28 INFO  com.task.Main -    ✅ Извлечено число из строки 2: 2
+2026-01-28 16:37:28 INFO  com.task.Main -    ✅ Извлечено число из строки 2: 3
+2026-01-28 16:37:28 INFO  com.task.Main -    ✅ Извлечено число из строки 2: 6
+2026-01-28 16:37:28 INFO  com.task.Main -    ✅ Извлечено число из строки 2: 5
+2026-01-28 16:37:28 INFO  com.task.Main -    ✅ Извлечено число из строки 2: 77
+2026-01-28 16:37:28 INFO  com.task.Main - Обрабатываем строку 3: ''
+2026-01-28 16:37:28 INFO  com.task.Main - ⚠️  Строка 3 НЕВАЛИДНА полностью, но извлекаем числа
+2026-01-28 16:37:28 INFO  com.task.Main - Обрабатываем строку 4: '11 2'
+2026-01-28 16:37:28 INFO  com.task.Main - ✅ Строка 4 ВАЛИДНА полностью → добавлено 2 чисел
+2026-01-28 16:37:28 INFO  com.task.Main - ОДИН МАССИВ из всех строк: [1, 2, 3, 1, 2, 3, 6, 5, 77, 11, 2]
+2026-01-28 16:37:28 INFO  com.task.Main - === ОБРАБОТКА ОДНОГО МАССИВА ===
+2026-01-28 16:37:28 INFO  com.task.Main - Обработка единого CustomArray:
+2026-01-28 16:37:28 INFO  com.task.Main - Программа завершена успешно в 16:37:28.268651900
+2026-01-28 16:39:08 INFO  com.task.Main - Программа запущена в 16:39:08.137968900
+2026-01-28 16:39:08 INFO  com.task.Main - Чтение данных из файла: data\Numbers.txt
+2026-01-28 16:39:08 INFO  com.task.Main - Прочитано строк: 4
+2026-01-28 16:39:08 INFO  com.task.Main - Строка [1]: '1 2 3'
+2026-01-28 16:39:08 INFO  com.task.Main - Строка [2]: '1 2 x3 6..5 77'
+2026-01-28 16:39:08 INFO  com.task.Main - Строка [3]: ''
+2026-01-28 16:39:08 INFO  com.task.Main - Строка [4]: '11 2'
+2026-01-28 16:39:08 INFO  com.task.Main - Обрабатываем строку 1: '1 2 3'
+2026-01-28 16:39:08 INFO  com.task.Main - Обрабатываем строку 2: '1 2 x3 6..5 77'
+2026-01-28 16:39:08 INFO  com.task.Main -     Извлечено число из строки 2: 1
+2026-01-28 16:39:08 INFO  com.task.Main -     Извлечено число из строки 2: 2
+2026-01-28 16:39:08 INFO  com.task.Main -     Извлечено число из строки 2: 3
+2026-01-28 16:39:08 INFO  com.task.Main -     Извлечено число из строки 2: 6
+2026-01-28 16:39:08 INFO  com.task.Main -     Извлечено число из строки 2: 5
+2026-01-28 16:39:08 INFO  com.task.Main -     Извлечено число из строки 2: 77
+2026-01-28 16:39:08 INFO  com.task.Main - Обрабатываем строку 3: ''
+2026-01-28 16:39:08 INFO  com.task.Main - Обрабатываем строку 4: '11 2'
+2026-01-28 16:39:08 INFO  com.task.Main - Программа завершена успешно в 16:39:08.160005
